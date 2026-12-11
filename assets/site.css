@@ -207,6 +207,11 @@ section { padding:110px 20px; }
 .evt-when { color:var(--terra); font-size:12px; font-weight:600; letter-spacing:1px; text-transform:uppercase; margin-bottom:8px; }
 .evt-body h3 { font-family:'Fraunces',serif; font-weight:500; font-size:21px; line-height:1.2; margin-bottom:8px; }
 .evt-body p { font-size:13.5px; color:var(--muted); margin-bottom:16px; }
+.evt-menu { border-top:1px solid rgba(200,162,102,.45); padding-top:14px; margin-bottom:18px; }
+.evt-menu-titre { font-family:'Fraunces',serif; font-size:16px; color:var(--ink); margin-bottom:10px; }
+.evt-menu-ligne { margin-bottom:10px; }
+.evt-menu-cat { display:block; color:var(--terra); font-size:11px; font-weight:600; letter-spacing:1.2px; text-transform:uppercase; margin-bottom:2px; }
+.evt-menu-plat { display:block; font-size:13.5px; color:var(--ink); line-height:1.45; }
 .evt-foot { margin-top:auto; display:flex; flex-direction:column; align-items:flex-start; gap:12px; }
 .evt-prix { font-family:'Fraunces',serif; font-size:17px; color:var(--ink); }
 .evt-invite { display:inline-flex; align-items:center; border:1.5px solid var(--gold); color:var(--olive); font-size:12px; font-weight:600; letter-spacing:1px; text-transform:uppercase; padding:8px 16px; border-radius:40px; }
