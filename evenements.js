@@ -25,6 +25,9 @@
                coupée, et s'ouvre en grand quand on clique dessus.
    telephone : facultatif (ex. "07 60 37 06 90") ; le bouton devient
                "Réserver au ..." et lance l'appel depuis un téléphone.
+   menu      : facultatif, la liste des plats d'un menu, affichée en
+               texte sous la description. Chaque ligne :
+               { titre: "Entrée", texte: "Le nom du plat" }
    exemple   : à SUPPRIMER sur les vrais événements ; tant qu'il vaut
                true, un badge "Exemple" s'affiche sur la carte.
 
@@ -61,10 +64,18 @@ var EVENEMENTS = [
   },
   {
     date: "2026-12-31",
-    titre: "Destination 2027, réveillon de la Saint-Sylvestre",
-    texte: "After, dîner et dance : une soirée exceptionnelle pour changer d'année. De 2026 à 2027, embarquez avec nous ! Places très limitées, réservez dès maintenant.",
+    titre: "Réveillon du 31 décembre 2026",
+    texte: "Animation avec DJ Pioufs et David Couper Fuel le magicien, et menu gastronomique du réveillon.",
+    prix: "95 € par personne",
     telephone: "04 86 80 27 50",
-    image: "images/affiche-reveillon-31-12.jpg",
-    affiche: true
+    image: "images/affiche-reveillon-31-12-menu.jpg",
+    affiche: true,
+    menu: [
+      { titre: "Apéritif", texte: "Une coupe de champagne Moët & Chandon servie à l'apéritif" },
+      { titre: "Entrée", texte: "Saumon gravelax et ses pickles, crème montée à la vodka et poivre rouge de Kampot" },
+      { titre: "Plat", texte: "Filet de bœuf Rossini, jus de bœuf monté à la moelle et truffe fraîche, émulsion de pommes de terre et légumes glacés" },
+      { titre: "Fromages", texte: "Panaché de trois fromages d'exception" },
+      { titre: "Dessert", texte: "Délice de chocolat et clémentine en trois textures" }
+    ]
   }
 ];

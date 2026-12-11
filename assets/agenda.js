@@ -61,6 +61,17 @@
     body.appendChild(el('div', 'evt-when', JOURS[d.getDay()] + ' ' + d.getDate() + ' ' + MOIS[d.getMonth()] + (e.heure ? ' · ' + e.heure : '')));
     body.appendChild(el('h3', '', e.titre));
     if(e.texte) body.appendChild(el('p', '', e.texte));
+    if(e.menu && e.menu.length){
+      var menu = el('div', 'evt-menu');
+      menu.appendChild(el('div', 'evt-menu-titre', 'Le menu'));
+      e.menu.forEach(function(m){
+        var ligne = el('div', 'evt-menu-ligne');
+        if(m.titre) ligne.appendChild(el('span', 'evt-menu-cat', m.titre));
+        if(m.texte) ligne.appendChild(el('span', 'evt-menu-plat', m.texte));
+        menu.appendChild(ligne);
+      });
+      body.appendChild(menu);
+    }
     var foot = el('div', 'evt-foot');
     if(e.prix) foot.appendChild(el('span', 'evt-prix', e.prix));
     var btn;
