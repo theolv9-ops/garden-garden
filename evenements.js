@@ -64,18 +64,18 @@ var EVENEMENTS = [
   },
   {
     date: "2026-12-31",
-    titre: "Réveillon du 31 décembre 2026",
-    texte: "Animation avec DJ Pioufs et David Couper Fuel le magicien, et menu gastronomique du réveillon.",
+    titre: "Réveillon dansant du 31 décembre",
+    texte: "Réveillon dansant et menu gastronomique. Réservation au 04 86 80 27 50 ou au 06 61 02 44 31.",
     prix: "95 € par personne",
     telephone: "04 86 80 27 50",
-    image: "images/affiche-reveillon-31-12-menu.jpg",
+    image: "images/affiche-reveillon-dansant-31-12.jpg",
     affiche: true,
     menu: [
-      { titre: "Apéritif", texte: "Une coupe de champagne Moët & Chandon servie à l'apéritif" },
-      { titre: "Entrée", texte: "Saumon gravelax et ses pickles, crème montée à la vodka et poivre rouge de Kampot" },
-      { titre: "Plat", texte: "Filet de bœuf Rossini, jus de bœuf monté à la moelle et truffe fraîche, émulsion de pommes de terre et légumes glacés" },
+      { titre: "Apéritif", texte: "Kir royal framboise ou Punch des Îles, petits feuilletés maison" },
+      { titre: "Entrée au choix", texte: "Saumon gravlax, pickles, crème à la vodka, poivre rouge de Kampot — ou — Foie gras maison, chutney d'oignons, pain grillé" },
+      { titre: "Plat au choix", texte: "Filet de bœuf Rossini, jus à la moelle, truffe fraîche, émulsion de pommes de terre, légumes glacés — ou — Risotto crème de butternut, Saint-Jacques grillées à l'huile fumée" },
       { titre: "Fromages", texte: "Panaché de trois fromages d'exception" },
-      { titre: "Dessert", texte: "Délice de chocolat et clémentine en trois textures" }
+      { titre: "Dessert au choix", texte: "Fondant au chocolat, crème anglaise noisette, croustillant noisette — ou — Millefeuille maison aux agrumes" }
     ]
   }
 ];
